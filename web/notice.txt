@@ -1,0 +1,12 @@
+kona-tts | Japanese speech synthesis for small devices
+Copyright 2026 ryoma-1125. Project code and student weights: Apache-2.0.
+Independent implementation with a compact Japanese reading table and a distilled voice.
+Teacher: chibi-tts (Simulacra Inc., Sakasegawa and Muhammed Nazeem), using the synthetic mio voice.
+https://github.com/simulacra-inc/chibi-tts
+Original lineage: tiny-voca (Muhammed Nazeem); Irodori-TTS v4.1-Small (Aratako, MIT).
+Reading supervision: mame-tts / mame-yomi, Copyright 2026 shunmoridev, Apache-2.0.
+https://github.com/shunmoridev/mame-tts
+Data: CC0 chibi-tts corpus, Japanese Common Voice text, ROHAN4600.
+https://github.com/ryoma-1125/kona-tts
+G is a new 6-bit model. No teacher weights or source recordings are bundled.
+Kana processing follows the Japanese layout of chibi-tts and chibi-yomi.

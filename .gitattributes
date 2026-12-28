@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.bin binary
+*.wav binary
+licenses/GCC-exception.txt whitespace=-blank-at-eof

@@ -1,0 +1,17 @@
+{
+  "name": "kona-tts-tools",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Offline demos and AVR regression tests for kona-tts",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "demos": "python3 tools/build_web.py && python3 tools/build_simulators.py",
+    "test": "node tools/test.mjs"
+  },
+  "devDependencies": {
+    "avr8js": "0.21.2",
+    "esbuild": "0.28.2"
+  }
+}

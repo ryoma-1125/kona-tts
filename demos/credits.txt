@@ -1,0 +1,23 @@
+kona-tts | Japanese speech synthesis for small devices
+Copyright 2026 ryoma-1125. Project code and student weights: Apache-2.0.
+Independent implementation with a compact Japanese reading table and a distilled voice.
+Teacher: chibi-tts (Simulacra Inc., Sakasegawa and Muhammed Nazeem), using the synthetic mio voice.
+https://github.com/simulacra-inc/chibi-tts
+Original lineage: tiny-voca (Muhammed Nazeem); Irodori-TTS v4.1-Small (Aratako, MIT).
+Reading supervision: mame-tts / mame-yomi, Copyright 2026 shunmoridev, Apache-2.0.
+https://github.com/shunmoridev/mame-tts
+Data: CC0 chibi-tts corpus, Japanese Common Voice text, ROHAN4600.
+https://github.com/ryoma-1125/kona-tts
+AVR8js 0.21.2, MIT. Standalone AVR-GCC build without Arduino Core.
+AVR startup and headers (modified BSD terms below).
+Copyright (c) 2002-2007 Marek Michalkiewicz
+Copyright (c) 2007, 2008 Eric B. Weddington
+Copyright (c) 2002, 2003, 2005-2007, 2012 Joerg Wunsch
+Copyright (c) 2003-2005 Theodore A. Roth
+Copyright (c) 2005, 2006 Carlos Lamas
+Copyright (c) 2007 Atmel Corporation
+Copyright (c) 2007 Dean Camera
+Copyright (c) 2009-2010 Jan Waclawek
+Copyright (c) 2013 Embecosm
+All rights reserved.
+See also GCC Runtime Library Exception 3.1.

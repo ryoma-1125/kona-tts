@@ -1,0 +1,53 @@
+kona-tts
+Copyright 2026 ryoma-1125
+
+Project code, new student weights and reading tables are provided under
+the Apache License, Version 2.0. See LICENSE and docs/provenance.md.
+This independent project is not an official release of the projects below.
+
+Speech and reading
+------------------
+chibi-tts, Copyright 2026 Sakasegawa and Muhammed Nazeem, Apache-2.0
+https://github.com/simulacra-inc/chibi-tts
+chibi-yomi and chibi-runtime, Simulacra Inc., Apache-2.0
+https://github.com/simulacra-inc/chibi-yomi
+https://github.com/simulacra-inc/chibi-runtime
+tiny-voca, Muhammed Nazeem (n4ze3m), Apache-2.0
+https://github.com/n4ze3m/tiny-voca
+mame-tts / mame-yomi, Copyright 2026 shunmoridev, Apache-2.0
+https://github.com/shunmoridev/mame-tts
+
+The kana mapping and pitch handling have been adapted and rewritten
+for the compact Japanese reader. New models were trained on acoustic
+parameters from the chibi-tts synthetic mio voice, and then on the output
+of our G model for AVR. The reading tables aggregate pronunciations from
+mame-yomi and include new vocabulary and adjustments. There are no
+upstream executable models or recordings in the distribution.
+
+The chibi-tts project credits Irodori-TTS v4.1-Small and
+Semantic-DACVAE-Japanese-32dim by Aratako (MIT) for synthetic speech.
+https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small
+The mame-yomi project credits Haqumei and IPA dictionary (mecab-ipadic).
+Copyright 2000, 2001, 2002, 2003 Nara Institute of Science and Technology.
+All Rights Reserved. These dictionaries are not shipped with kona-tts.
+
+Text sources
+------------
+CC0 1.0 (licenses/CC0-1.0.txt)
+Simulacra Inc. chibi-tts corpus, Common Voice Japanese text, ROHAN4600.
+Source revisions and the scope of the training inputs are documented
+in docs/provenance.md.
+
+Standalone AVR demos
+--------------------
+AVR8js 0.21.2, Copyright (c) 2019-2025 Uri Shaked. MIT.
+https://github.com/wokwi/avr8js
+The simulator includes a bundled, minified subset. See licenses/avr8js-MIT.txt.
+AVR startup and headers are covered by the modified BSD terms in
+licenses/avr-libc.txt. Additional notices are listed in demos/credits.txt.
+AVR-GCC runtime support is used under the GCC Runtime Library Exception 3.1.
+See licenses/GCC-exception.txt. The simulator images omit the Arduino core.
+The Arduino sketches are distributed as source code.
+
+Arduino is a trademark of its respective owner. Board names identify the
+build targets. This project is independent and has no official endorsement.
